@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="98.842" tests="13" skipped="0" failures="0" errors="0">
+<testcase classname="Login functionality" name="Login with valid credentials - #1.1" time="10.883">
+<system-out><![CDATA[
+Given user navigates to login page..........................................passed
+When user enters valid email address abcdef06@gmail.com into email field....passed
+And user enters valid password 1@2345 into password field...................passed
+And user clicks on login button.............................................passed
+Then user should get successfully logged in.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality" name="Login with valid credentials - #1.2" time="7.338">
+<system-out><![CDATA[
+Given user navigates to login page..........................................passed
+When user enters valid email address xyz1106@gmail.com into email field.....passed
+And user enters valid password 9876@K into password field...................passed
+And user clicks on login button.............................................passed
+Then user should get successfully logged in.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality" name="Login with invalid credentials" time="7.245">
+<system-out><![CDATA[
+Given user navigates to login page..........................................passed
+When user enters invalid email address into email field.....................passed
+And user enters invalid password "1@234567" into password field.............passed
+And user clicks on login button.............................................passed
+Then user should get a warning message about credentials mismatch...........passed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality" name="Login with valid email and invalid password" time="7.525">
+<system-out><![CDATA[
+Given user navigates to login page..........................................passed
+When user enters valid email address "abcdef06@gmail.com" into email field..passed
+And user enters invalid password "1@234567" into password field.............passed
+And user clicks on login button.............................................passed
+Then user should get a warning message about credentials mismatch...........passed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality" name="Login with invalid email and valid password" time="7.32">
+<system-out><![CDATA[
+Given user navigates to login page..........................................passed
+When user enters invalid email address into email field.....................passed
+And user enters valid password "1@2345" into password field.................passed
+And user clicks on login button.............................................passed
+Then user should get a warning message about credentials mismatch...........passed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality" name="Login with empty credentials" time="6.823">
+<system-out><![CDATA[
+Given user navigates to login page..........................................passed
+When user dont enter any email address into email field.....................passed
+And user dont enter password into password field............................passed
+And user clicks on login button.............................................passed
+Then user should get a warning message about credentials mismatch...........passed
+]]></system-out>
+</testcase>
+<testcase classname="Register functionality" name="User creates an account only with mandatory fields" time="9.743">
+<system-out><![CDATA[
+Given User navigates to register account page...............................passed
+When User enters the details into below fields..............................passed
+And User selects privacy policy.............................................passed
+And User clicks on continue button..........................................passed
+Then User account should get created successfully...........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Register functionality" name="User creates an account only with all fields" time="9.717">
+<system-out><![CDATA[
+Given User navigates to register account page...............................passed
+When User enters the details into below fields..............................passed
+And User selects Yes for Newsletter.........................................passed
+And User selects privacy policy.............................................passed
+And User clicks on continue button..........................................passed
+Then User account should get created successfully...........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Register functionality" name="User creates a duplicate account" time="9.681">
+<system-out><![CDATA[
+Given User navigates to register account page...............................passed
+When User enters the details into below fields with duplicate email.........passed
+And User selects Yes for Newsletter.........................................passed
+And User selects privacy policy.............................................passed
+And User clicks on continue button..........................................passed
+Then User should get a proper warning about duplicate email.................passed
+]]></system-out>
+</testcase>
+<testcase classname="Register functionality" name="User creates an acoount without filling any details" time="6.504">
+<system-out><![CDATA[
+Given User navigates to register account page...............................passed
+When User dont enter any details into fields................................passed
+And User clicks on continue button..........................................passed
+Then User should get proper warning messages for every mandatory field......passed
+]]></system-out>
+</testcase>
+<testcase classname="search functionality" name="User searches for a valid product" time="5.37">
+<system-out><![CDATA[
+Given User opens the application............................................passed
+When User enters valid product "HP" into search box field...................passed
+And User clicks on Search button............................................passed
+Then User should get valid product displayed in search results..............passed
+]]></system-out>
+</testcase>
+<testcase classname="search functionality" name="User searches for an invalid product" time="5.071">
+<system-out><![CDATA[
+Given User opens the application............................................passed
+When User enters invalid product "Honda" into search box field..............passed
+And User clicks on Search button............................................passed
+Then User should get a message about no product matching....................passed
+]]></system-out>
+</testcase>
+<testcase classname="search functionality" name="User searches without any product" time="4.768">
+<system-out><![CDATA[
+Given User opens the application............................................passed
+When User dont enter any product name into search box field.................passed
+And User clicks on Search button............................................passed
+Then User should get a message about no product matching....................passed
+]]></system-out>
+</testcase>
+</testsuite>
